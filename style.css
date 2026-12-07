@@ -62,4 +62,5 @@ body.viewing main,body.viewing header,body.viewing footer{filter:grayscale(1)}
 .modal.open{display:flex}
 .box{position:relative;background:#fff;max-width:640px;width:100%;max-height:calc(100vh - 40px);overflow:auto;padding:64px clamp(28px,7vw,64px) 56px;line-height:1.5;border-radius:0;box-shadow:0 12px 40px rgba(0,0,0,.2)}
 .box p{margin:0 0 1em}.box p:last-child{margin:0}
+@media (max-width:640px){.box{font-size:16px}}
 .close{position:absolute;top:8px;right:8px;width:44px;height:44px;background:none;border:0;cursor:pointer;font-size:26px;line-height:1}
